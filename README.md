@@ -16,6 +16,12 @@ _Word-Level Alignments_ © 2026 [Mission Mutual](https://missionmutual.org)
 
 This alignment data is licensed under [CC BY-SA 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en).
 
+## Audio
+
+© 2022 Biblica, Inc. and Davar Partners International. Licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
+
+Verse timings for EXO 30, 1KI 14, ISA 57, MAT 2, MRK 8 and REV 14,17-18 were created by forced alignment with [skylord/wav2vec2-large-xlsr-hindi](https://huggingface.co/skylord/wav2vec2-large-xlsr-hindi) (Apache-2.0, revision `c3bd6e40`), not placed by hand.
+
 ## Structure
 
 The repository is organized by language codes, with each language folder containing USFM and USX content files.
